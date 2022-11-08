@@ -7,7 +7,9 @@ ________, inspired by Genius, is ______________.
 * Logged-out users are directed to the splash page.
 
 ## 2. Tracks
-* Users and logged-out users have access to view all featured tracks
+* Users and logged-out users have access to view all featured tracks.
+* The logged-in user may create or update Tracks that meet validation.
+* Users may only delete the tracks that they have created.
 
 ## 3. Annotations
 * Logged-in users are able to annotate lyrics on featured tracks.
