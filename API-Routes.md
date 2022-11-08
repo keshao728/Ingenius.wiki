@@ -1,4 +1,4 @@
-#USER AUTHENTICATION/AUTHORIZATION
+# USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
 
