@@ -356,7 +356,8 @@ Creates and returns a new song
     }
     ```
 
-* Error response: Couldn't find an Album with the specified albumId if albumId
+
+* Error response: Couldn't find an artist with the specified Artist Id 
   is not null
   * Status Code: 404
   * Headers:
@@ -365,7 +366,7 @@ Creates and returns a new song
 
     ```json
     {
-      "message": "Album couldn't be found",
+      "message": "Artist couldn't be found",
       "statusCode": 404
     }
     ```
