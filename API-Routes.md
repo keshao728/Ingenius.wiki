@@ -261,7 +261,7 @@ Returns the information about the current user that is logged in.
 
 Returns all Songs of the Artist.
 
-* Require Authentication: true
+* Require Authentication: false
 * Request
   * Method: GET
   * URL: /api/:artist
@@ -289,3 +289,84 @@ Returns all Songs of the Artist.
       ]
     }
     ```
+* Error response: Couldn't find an Artist with the specified Artist id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Artist couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Create a Song
+
+Creates and returns a new song
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/songs
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Songs": [
+        {
+         "id": 1,
+         "albumCover": "img.url",
+         "songName": "skeletons",
+         "artistName": "Keshi",
+         "soundTrack": "track.url"
+         "releaseDate": "July 16, 2019"
+         "lyrics": "",
+         "upvote": "10000"
+         "createdAt": "2021-11-19 20:39:36",
+         "updatedAt": "2021-11-19 20:39:36",
+        }
+       ]
+    }
+    ````
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "title": "Song title is required",
+        "url": "Audio is required"
+      }
+    }
+    ```
+
+* Error response: Couldn't find an Album with the specified albumId if albumId
+  is not null
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Album couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
