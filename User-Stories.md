@@ -21,7 +21,7 @@
 ## Update
 ## Delete
 
-#Upvotes
+# Upvotes
 ## Create
 ## Read
 ## Update
