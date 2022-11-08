@@ -453,3 +453,40 @@ Updates and returns an existing track.
       "statusCode": 404
     }
     ```
+
+### Delete a Track
+
+Deletes an existing Track.
+
+* Require Authentication: true
+* Require proper authorization: Track must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/:artist-:song
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a Track with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Track couldn't be found",
+      "statusCode": 404
+    }
+    ```
