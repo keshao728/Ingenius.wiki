@@ -1,4 +1,3 @@
-# MVP List
 ________, inspired by Genius, is ______________.
 
 ## 1. Users
