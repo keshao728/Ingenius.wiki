@@ -240,13 +240,52 @@ Returns the information about the current user that is logged in.
 
     ```json
     {
-      "id": 1,
-      "albumCover": "img.url",
-      "songName": "skeletons",
-      "artistName": "Keshi",
-      "soundTrack": "track.url"
-      "releaseDate": "July 16, 2019"
-      "lyrics": "",
-      "upvote": "10000"
+      "Songs": [
+        {
+         "id": 1,
+         "albumCover": "img.url",
+         "songName": "skeletons",
+         "artistName": "Keshi",
+         "soundTrack": "track.url"
+         "releaseDate": "July 16, 2019"
+         "lyrics": "",
+         "upvote": "10000"
+         "createdAt": "2021-11-19 20:39:36",
+         "updatedAt": "2021-11-19 20:39:36",
+        }
+       ]
+    }
+    ```
+
+### Get all Songs of the Artist
+
+Returns all Songs of the Artist.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/:artist
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Songs": [
+        {
+          "id": 1,
+          "userId": 1,
+          "userName": "Kelly"
+          "albumCover": "img.url",
+          "songName": "skeletons",
+          "artistName": "Keshi"
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+        }
+      ]
     }
     ```
