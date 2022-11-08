@@ -493,4 +493,3 @@ Deletes an existing Track.
 
 # Annotation
 # Comments
-# Upvotes
