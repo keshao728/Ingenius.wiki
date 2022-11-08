@@ -309,7 +309,7 @@ Creates and returns a new song
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/songs
+  * URL: /api/:artist-:song
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -370,4 +370,86 @@ Creates and returns a new song
       "statusCode": 404
     }
     ```
+### Edit a Track
 
+Updates and returns an existing track.
+
+* Require Authentication: true
+* Require proper authorization: Track must be created by the current user
+* Request
+  * Method: PUT
+  * URL: /api/:artist-:song/edit
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Songs": [
+        {
+         "id": 1,
+         "albumCover": "img.url",
+         "songName": "skeletons",
+         "artistName": "Keshi",
+         "soundTrack": "track.url"
+         "releaseDate": "July 16, 2019"
+         "lyrics": "",
+        }
+       ]
+    }
+    ````
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Songs": [
+        {
+         "id": 1,
+         "albumCover": "img.url",
+         "songName": "skeletons",
+         "artistName": "Keshi",
+         "soundTrack": "track.url"
+         "releaseDate": "July 16, 2019"
+         "lyrics": "",
+         "upvote": "10000"
+         "createdAt": "2021-11-19 20:39:36",
+         "updatedAt": "2021-11-19 20:39:36",
+        }
+       ]
+    }
+    ````
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "title": "Song title is required",
+        "url": "Audio is required"
+      }
+    }
+    ```
+
+* Error response: Couldn't find a track with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Track couldn't be found",
+      "statusCode": 404
+    }
+    ```
