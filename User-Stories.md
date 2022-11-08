@@ -1,5 +1,10 @@
 # Tracks
 ## Create
+### User Story:
+* As a logged-in user, I want to be able to create new tracks.
+
+
+
 ## Read
 ## Update
 ## Delete
