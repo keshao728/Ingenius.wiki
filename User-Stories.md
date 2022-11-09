@@ -68,16 +68,35 @@ As a registered user, I want to be able to update annotations that I have create
 
 # :keyboard: Comments
 ## Create
-- As a registered user, I want to be able to create comments on songs so that I can express my opinions and discuss the songs with other users.
+As a registered user, I want to be able to create comments on songs so that I can express my opinions and discuss the songs with other users.
+
+### Acceptance Criteria:
+* A registered user can leave a comment on a song.
+* A text area will be displayed near the bottom of a song's page which will allow users to create and submit a comment.
+* Upon creation of the comment, the comment will be displayed at the bottom of the song's page.
 
 ## Read
 - As a registered or unregistered user, I want to be able to view comments that users have created on a song so that I know what other people think about it.
 
+### Acceptance Criteria:
+* A user does not need to be logged in to view comments.
+* Comments will be displayed at the bottom of the individual song page.
+* The comments will be displayed with name of the user who created it and the time it was created.
+
 ## Update
 - As a registered user, I want to be able to update comments that I create on songs so that they reflect the most up to date opinions and thoughts I have about the song.
 
+### Acceptance Criteria:
+- Only a registered user can edit the comments they have created.
+- Registered users will be able to view all the comments they have created via their profile page.
+- On the song page, a button will show next to the user's comment which will allow the user to edit their comment.
+- Upon a successful edit, the comment is saved and updated.
+
 ## Delete
-- As a registered user, I want to be able to delete comments that I create about a song.
+- As a registered user, I want to be able to delete comments that I create about a song.  Sometimes comments were created in the moment or no longer reflect what I think about the song and so it would be great to be able to remove said comments.
+
+- Only a registered user can delete the comments they have created.
+- When a registered user views a comment they have created, they have a button displayed which allows them to delete the comment.
 
 
 # :arrow_up: Upvotes
