@@ -42,18 +42,28 @@ As a registered Genius user I want to be able to create annotations for song lyr
 * Upon creation of the annotation, the modal will close and the annotated part of the song will be highlighted.
 
 ## Read
-As a registered or unregistered user, I want to be able to see annotations for songs when I click on highlighted parts of a song's lyrics so that I can see what the lyrics might mean.
+As a registered or unregistered user, I want to be able to see annotations for songs when I click on highlighted parts of a song's lyrics.  I would like to see what other users think the lyrics mean as well as being able to view my own annotations for the songs.
 
 ### Acceptance Criteria:
-* A user does not need to be logged in to view the song page.
-* Users can search for their favorite tracks and click them to go to the song's page.
-* Users can easily access details of the song as well as the lyrics.
+* A user does not need to be logged in to view the annotations.
+* Annotations will be indicated by highlighted sections of the lyrics on the song's page.
+* When the highlighted lyrics are clicked, a modal will open to the side and display the annotation.
 
 ## Update
-- As a registered user, I want to be able to update annotations that I have created so that the annotations have the most up to date information.
+As a registered user, I want to be able to update annotations that I have created.  Sometimes people's opinions of what lyrics mean may change or the artist of the song will share what the lyrics actually mean and it would be great to be able to update the annotations respectively.
+
+### Acceptance Criteria:
+- Only a registered user can edit the annotations they have created.
+- Registered users will be able to view all the annotations they have created via their profile page.
+- Upon a successful edit, the annotation is saved and updated.
 
 ## Delete
 - As a registered user, I want to be able to delete the annotations that I have created.
+
+### Acceptance Criteria:
+- Only a registered user can delete the songs they have created.
+- When a registered user views a song they have created, they have a button displayed which allows them to delete the song.
+- Upon successful deletion, the user is redirected to the home page.
 
 
 # :keyboard: Comments
