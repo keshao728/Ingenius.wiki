@@ -791,7 +791,7 @@ Downvoting on annotation by it's Id
 * Require proper authorization: vote must voted by the current user 
 * Request
   * Method: PUT
-  * URL: /annotations/:id/upvote
+  * URL: /annotations/:id/downvote
   * Headers:
     * Content-Type: application/json
   * Body:
