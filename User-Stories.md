@@ -1,27 +1,53 @@
-# Tracks
-## Create
-* As a registered user I want to be able to create new songs.
-  * When I'm on any page on the site:
-    * I can click a button to create a new song
-       * So other people can see the lyrics and the song's details.
+# :musical_note: Tracks
+## Create 
+As a registered Genius user I want to be able to create a song and provide details of the song such as the artist and lyrics.  I want to be able to express my appreciation for music by being able to provide a page for others to view a specific song and follow along with the lyrics.
+
+### Acceptance Criteria:
+* A registered user can click on a link which loads a page where they can create a song.
+* Upon creation of a song, the user is redirected to the song's individual page.
 
 ## Read
-- As a registered or unregistered user, I want to be able to view individual songs as well as its lyrics and details.
+As a curious visitor or registered Genius user, I want to able to view the page for a specific song which provides details about the song as well as the lyrics for the song.  Being able to have the lyrics clearly displayed will allow me to learn the words to my favorite songs and sing along as well.
+
+### Acceptance Criteria:
+* A user does not need to be logged in to view the song page.
+* Users can search for their favorite tracks and click them to go to the song's page.
+* Users can easily access details of the song as well as the lyrics.
 
 ## Update
-- As a registered user, I want to be able to update song lyrics as well as the details of the song so the songs can have the most up to date information.
+As a registered Genius user, I would like to be able to update the details of a song, including the lyrics.  Often times people mishear lyrics to a song or enter the wrong details. So I would like the option to easily correct such errors or to just provide details of a song that were previously omitted.
+
+### Acceptance Criteria:
+- Only a registered user can edit the songs they have created.
+- When a registered user views a song they created, they have buttons displayed which allow them to edit the song.
+- Upon a successful edit, the user is redirected to the song's page.
 
 ## Delete
-- As a registered user, I want to be able to delete the songs that I have created.
+As a registered Genius user, I want to be able to delete songs that I have created in case I created them by mistake.
+
+### Acceptance Criteria:
+- Only a registered user can delete the songs they have created.
+- When a registered user views a song they have created, they have a button displayed which allows them to delete the song.
+- Upon successful deletion, the user is redirected to the home page.
    
    
    
-# Annotations
+# :scroll: Annotations
 ## Create
-- As a registered user, I want to be able to create annotations for lyrics of a song so I can suggest meanings behind lyrics to others.
+As a registered Genius user I want to be able to create annotations for song lyrics to express my thoughts on the meanings behind said lyrics to other users.  Song lyrics have lots of depth and differ in meaning depending on the listener and it would be great to share it with the community.
+
+### Acceptance Criteria:
+* A registered user can highlight parts of lyrics and create an annotation.
+* Upon highlighting and clicking to create and annotation, a modal will pop up where the user can type and submit the annotation.
+* Upon creation of the annotation, the modal will close and the annotated part of the song will be highlighted.
 
 ## Read
-- As a registered or unregistered user, I want to be able to see annotations for songs when I click on highlighted parts of a song's lyrics so that I can see what the lyrics might mean.
+As a registered or unregistered user, I want to be able to see annotations for songs when I click on highlighted parts of a song's lyrics so that I can see what the lyrics might mean.
+
+### Acceptance Criteria:
+* A user does not need to be logged in to view the song page.
+* Users can search for their favorite tracks and click them to go to the song's page.
+* Users can easily access details of the song as well as the lyrics.
 
 ## Update
 - As a registered user, I want to be able to update annotations that I have created so that the annotations have the most up to date information.
@@ -30,7 +56,7 @@
 - As a registered user, I want to be able to delete the annotations that I have created.
 
 
-# Comments
+# :keyboard: Comments
 ## Create
 - As a registered user, I want to be able to create comments on songs so that I can express my opinions and discuss the songs with other users.
 
@@ -44,7 +70,7 @@
 - As a registered user, I want to be able to delete comments that I create about a song.
 
 
-# Upvotes
+# :arrow_up: Upvotes
 ## Create
 - As a registered user, I want to be able to upvote or downvote a song so that I can easily express my approval or disapproval of a song.
 
