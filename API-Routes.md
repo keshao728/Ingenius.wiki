@@ -963,7 +963,7 @@ Downvoting on annotation by it's Id
     ```
 
 
-# Unvote to Annotation by it's Id
+## Unvote to Annotation by it's Id
 Downvoting on annotation by it's Id
 * Require Authentication: true
 * Require proper authorization: vote must voted by the current user 
