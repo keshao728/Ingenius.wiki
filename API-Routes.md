@@ -905,7 +905,7 @@ Returns all the Comments that belong to a Track specified by Track's id.
     }
     ```
 
-### Create a Comment for a Track based on the Tracks's id
+## Create a Comment for a Track based on the Tracks's id
 
 Create and return a new comment for a Track specified by the Track's id.
 
@@ -955,7 +955,7 @@ Create and return a new comment for a Track specified by the Track's id.
     }
     ```
 
-### Edit a Comment
+## Edit a Comment
 
 Update and return an existing comment.
 
@@ -1005,7 +1005,7 @@ Update and return an existing comment.
     }
     ```
 
-### Delete a Comment
+## Delete a Comment
 
 Update and return an existing comment.
 
