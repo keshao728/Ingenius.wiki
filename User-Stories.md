@@ -101,10 +101,22 @@ As a registered user, I want to be able to create comments on songs so that I ca
 
 # :arrow_up: Upvotes
 ## Create
-- As a registered user, I want to be able to upvote or downvote a song so that I can easily express my approval or disapproval of a song.
+- As a registered user, I want to be able to upvote or downvote an annotation so that I can easily express my approval or disapproval what a user thinks the lyrics mean.
+
+### Acceptance Criteria:
+* A registered user can upvote or downvote an annotation.
+* When clicking on an annotation, a modal will show with a thumbs up and thumbs down buttons next to a vote count. Upon clicking either, the count will increment or decrement appropriately.
 
 ## Read
-- As a registered or unregistered user, I want to be able to see the amount of upvotes or downvotes a song has so that I can easily see whether a song is popular or not.
+- As a registered or unregistered user, I want to be able to see the amount of upvotes or downvotes an annotation has so that I can easily see whether a it is likely to reflect the possible meanings behind the lyrics.
+
+### Acceptance Criteria:
+* A user does not need to be logged in to view the votes on an annotation.
+* When clicking on an annotation, a modal will show with a thumbs up and thumbs down buttons next to a vote count.
 
 ## Update
--  As a registered user, I want to be able to take away and upvote or downvote so that songs have my most up to date approval or disapproval or in case I accidentally click one or the other.
+-  As a registered user, I want to be able to take away an upvote or downvote so that annotations have my most up to date approval or disapproval or in case I accidentally click one or the other.
+
+### Acceptance Criteria:
+* A registered user can upvote or downvote an annotation.
+* When clicking on an annotation, a modal will show with a thumbs up and thumbs down buttons next to a vote count. Upon clicking either, the count will increment or decrement appropriately.
