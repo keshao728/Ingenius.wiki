@@ -672,4 +672,357 @@ Update and return an existing comment.
      }
     ```
 
+## Get an annotation by Id
+
+Return an annotation based on the annotation's Id
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /annotation/:id
+  * Body: none
+
+  * Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+     ```json
+    {
+      "Annotations": 
+        {
+          "id": 1,
+          "trackId": 1,
+          "userId": 1,
+          "annotation": "This is first annotation",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",  
+        }      
+    }
+    ```
+    
+## Create a new annotation
+
+Create a new annotation on a public web page.
+* Require Authentication: True
+* Request
+  * Method: POST
+  * URL: /annotation
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "annotation": "This is new annotation!",      
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Annotations": 
+        {
+          "id": 1,
+          "trackId": 1,
+          "userId": 1,
+          "annotation": "This is new annotation",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",  
+        }      
+    }
+    ```
+
+* Error response: need to be Login/create account to create annotation
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to Login or create account to create annotation",
+      "statusCode": 404
+    }
+    ```
+
+## Edit an annotation
+
+Updates an annotation created by the authenticated user
+* Require Authentication: True
+* Request
+  * Method: PUT
+  * URL: /annotations/:id
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "annotation": "This is an edit annotation",
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Annotations": 
+        {
+          "id": 1,
+          "trackId": 1,
+          "userId": 1,
+          "annotation": "This is an edit annotation",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",  
+        }      
+    }
+    ```
+
+* Error response: need to be Login/create account to create annotation
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to Login or create account to create annotation",
+      "statusCode": 404
+    }
+    ```
+
+## Delete annotation
+
+Delete an existing annotation
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/reviews/:reviewId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: need to be Login/create account to create annotation
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to Login or create account to create annotation",
+      "statusCode": 404
+    }
+    ```
+
+## Upvote to Annotation by it's Id
+
+Upvoting on annotation by it's Id
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /annotations/:id/upvote
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "upvote": "+1",
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Upvotes": 
+        {
+          "id": 1,
+          "annotationId": 1,
+          "upvote": "+1",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",  
+        }      
+    }
+    ```
+
+* Error response: need to be Login/create account to create annotation
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to Login or create account to create annotation",
+      "statusCode": 404
+    }
+    ```
+
+* Error response: Need to be not voted yet but login
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to be not vote yet but login" ,
+      "statusCode": 404
+    }
+    ```
+
+
+    
+## Downvote to Annotation by it's Id
+
+Downvoting on annotation by it's Id
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /annotations/:id/upvote
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "upvote": "-1",
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+     ```json
+    {
+      "Upvotes": 
+        {
+          "id": 1,
+          "annotationId": 1,
+          "upvote": "+1",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",  
+        }      
+    }
+    ```
+
+* Error response: need to be Login/create account to create annotation
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to Login or create account to create annotation",
+      "statusCode": 404
+    }
+    ```
+
+* Error response: Need to be not voted yet but login
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to be not vote yet but login" ,
+      "statusCode": 404
+    }
+    ```
+
+
+# Unvote to Annotation by it's Id
+Downvoting on annotation by it's Id
+* Require Authentication: true
+* Require proper authorization: vote must voted by the current user 
+* Request
+  * Method: PUT
+  * URL: /annotations/:id/upvote
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "upvote": "-1",
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+     ```json
+    {
+      "Upvotes": 
+        {
+          "id": 1,
+          "annotationId": 1,
+          "upvote": "+1",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",  
+        }      
+    }
+    ```
+
+* Error response: need to be Login/create account to create annotation
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to Login or create account to create annotation",
+      "statusCode": 404
+    }
+    ```
+
+* Error response: Need to be vote 
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Need to be not vote" ,
+      "statusCode": 404
+    }
+    ```
+
 
