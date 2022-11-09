@@ -491,4 +491,185 @@ Deletes an existing Track.
     ```
 
 # Annotation
-# Comments
+
+## Comments
+
+### Get all Comments by a Track's id
+
+Returns all the Comments that belong to a Track specified by Track's id.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/tracks/:trackId/comments
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Comments": [
+        {
+          "id": 1,
+          "userId": 1,
+          "trackId": 1,
+          "comment": "We got London on da track!",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+          },
+          "Track": {
+            "id": 1,
+            "userId": 1,
+            "lyrics": "123 Disney Lane",
+            "createdAt": "2021-11-19 20:39:36",
+            "updatedAt": "2021-11-19 20:39:36",
+          },
+        }
+      ]
+    }
+    ```
+
+* Error response: Couldn't find a Track with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Track couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Create a Comment for a Track based on the Tracks's id
+
+Create and return a new comment for a Track specified by the Track's id.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/tracks/:trackId/comments
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "comment": "We the best music!",
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+       "id": 1,
+       "userId": 1,
+       "trackId": 1,
+       "comment": "We the best music!",
+       "createdAt": "2021-11-19 20:39:36",
+       "updatedAt": "2021-11-19 20:39:36",
+     }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "body": "Comment body text is required"
+      }
+    }
+    ```
+
+### Edit a Comment
+
+Update and return an existing comment.
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/tracks/:trackId/comments
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "comment": "We NOT the best music!",
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+       "id": 1,
+       "userId": 1,
+       "trackId": 1,
+       "comment": "We NOT the best music!",
+       "createdAt": "2021-11-19 20:39:36",
+       "updatedAt": "2021-11-20 20:39:36",
+     }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "body": "Comment body text is required"
+      }
+    }
+    ```
+
+### Delete a Comment
+
+Update and return an existing comment.
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/tracks/:trackId/comments
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+      "message": "Successfully deleted",
+      "statusCode": 200
+     }
+    ```
+
+
