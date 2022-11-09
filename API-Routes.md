@@ -657,7 +657,7 @@ Delete an existing annotation
       "statusCode": 404
     }
     ```
-### Upvote
+# Upvote
 ## Upvote to Annotation by it's Id
 
 Upvoting on annotation by it's Id
