@@ -222,7 +222,7 @@ user's information.
     }
     ```
 # Tracks
-### Get the current tracks
+### Get the All tracks
 
 Returns the information about the current user that is logged in.
 
@@ -257,51 +257,6 @@ Returns the information about the current user that is logged in.
     }
     ```
 
-### Get all Songs of the Artist
-
-Returns all Songs of the Artist.
-
-* Require Authentication: false
-* Request
-  * Method: GET
-  * URL: /api/:artist
-  * Body: none
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "Songs": [
-        {
-          "id": 1,
-          "userId": 1,
-          "userName": "Kelly"
-          "albumCover": "img.url",
-          "songName": "skeletons",
-          "artistName": "Keshi"
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
-        }
-      ]
-    }
-    ```
-* Error response: Couldn't find an Artist with the specified Artist id
-  * Status Code: 404
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Artist couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
 ### Create a Song
 
 Creates and returns a new song
@@ -309,7 +264,7 @@ Creates and returns a new song
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/:artist-:song
+  * URL: /tracks/new
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -377,7 +332,7 @@ Updates and returns an existing track.
 * Require proper authorization: Track must be created by the current user
 * Request
   * Method: PUT
-  * URL: /api/:artist-:song/edit
+  * URL: /tracks/:id
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -461,7 +416,7 @@ Deletes an existing Track.
 * Require proper authorization: Track must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/:artist-:song
+  * URL: /tracks/:id
   * Body: none
 
 * Successful Response
@@ -491,7 +446,6 @@ Deletes an existing Track.
     ```
 
 # Annotation
-
 
 
 ## Get an annotation by Id
@@ -629,7 +583,7 @@ Delete an existing annotation
 * Require Authentication: true
 * Request
   * Method: DELETE
-  * URL: /api/reviews/:reviewId
+  * URL: /annotation/:Id
   * Body: none
 
 * Successful Response
