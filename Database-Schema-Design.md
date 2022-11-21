@@ -1,1 +1,1 @@
-<a href="https://drive.google.com/uc?export=view&id=1Szke77EhOZk6978R09CdUMkJnjD9HTwa"><img src="https://drive.google.com/uc?export=view&id=1Szke77EhOZk6978R09CdUMkJnjD9HTwa" style="width: 650px; max-width: 100%; height: auto" title="Genius Schema" />
+<a href="https://drive.google.com/uc?export=view&id=1Szke77EhOZk6978R09CdUMkJnjD9HTwa"><img src="https://i.pinimg.com/originals/c6/64/61/c66461edc998f7e852cd66522deeee8b.jpg" style="width: 650px; max-width: 100%; height: auto" title="Genius Schema" />
